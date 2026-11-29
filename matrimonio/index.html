@@ -8,6 +8,7 @@
 <title>Maria Augusta & Giuseppe</title>
 <meta name="description" content="Maria Augusta e Giuseppe — 20 Marzo 2027, Curitiba, Brasil">
 <meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20fill%3D%27%23F4F1E8%27%2F%3E%3Ctext%20x%3D%2716%27%20y%3D%2723%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20font-family%3D%27Georgia%2Cserif%27%20fill%3D%27%234A5740%27%3E%E2%99%A1%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="shortcut icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20fill%3D%27%23F4F1E8%27%2F%3E%3Ctext%20x%3D%2716%27%20y%3D%2723%27%20text-anchor%3D%27middle%27%20font-size%3D%2720%27%20font-family%3D%27Georgia%2Cserif%27%20fill%3D%27%234A5740%27%3E%E2%99%A1%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -879,6 +880,10 @@ section {
   font-weight: 300;
   color: var(--ink-soft);
   font-style: italic;
+}
+.no-detect {
+  unicode-bidi: plaintext;
+  pointer-events: none;
 }
 /* legacy – kept for any remaining references */
 .gift-items { display: none; }
@@ -1843,7 +1848,7 @@ span[data-lang-inline] { display: none; }
             <span data-lang-inline="en">February 6, 2027 &nbsp;·&nbsp; 8:00 PM</span>
           </p>
           <p class="timeline-address">Via Vezza d'Oglio 14, 20139 Milano</p>
-          <a class="timeline-maps-link" href="https://maps.google.com/maps?q=Via+Vezza+d'Oglio+14+Milano" target="_blank" rel="noopener">Maps ↗</a>
+          <a class="timeline-maps-link" href="https://maps.app.goo.gl/Y7XguSvjbVjZDW1S7" target="_blank" rel="noopener">Maps ↗</a>
         </div>
       </div>
 
@@ -1922,7 +1927,7 @@ span[data-lang-inline] { display: none; }
             <span data-lang-inline="en">March 20, 2027 &nbsp;·&nbsp; 4:00 PM</span>
           </p>
           <p class="timeline-address">R. Vitório João Brunor 688, Abranches, Curitiba</p>
-          <a class="timeline-maps-link" href="https://maps.google.com/maps?q=R.+Vit%C3%B3rio+Jo%C3%A3o+Brunor+688+Abranches+Curitiba+PR" target="_blank" rel="noopener">Maps ↗</a>
+          <a class="timeline-maps-link" href="https://maps.app.goo.gl/XZtAGhQ4uXsfyD767" target="_blank" rel="noopener">Maps ↗</a>
         </div>
 
         <div class="timeline-stop">
@@ -1941,9 +1946,9 @@ span[data-lang-inline] { display: none; }
             </div>
           </div>
           <p class="timeline-date">
-            <span data-lang-inline="it">A seguire dopo la messa</span>
-            <span data-lang-inline="pt">A seguir após a missa</span>
-            <span data-lang-inline="en">reception following the mass</span>
+            <span data-lang-inline="it">20 marzo 2027 · A seguire dalla cerimonia</span>
+            <span data-lang-inline="pt">20 de março de 2027 · Após a cerimônia</span>
+            <span data-lang-inline="en">March 20, 2027 · Following the Mass</span>
           </p>
           <p class="timeline-address">Av. Munhoz da Rocha 1146, Cabral, Curitiba</p>
           <a class="timeline-maps-link" href="https://maps.google.com/?q=Graciosa+Country+Club+Curitiba" target="_blank" rel="noopener">Maps ↗</a>
@@ -1954,7 +1959,11 @@ span[data-lang-inline] { display: none; }
       <div class="dress-code-block">
         <img class="dress-icon" src="assets/icon-dress.svg" alt="" aria-hidden="true">
         <div>
-          <p class="dress-label">Dress Code Consigliato</p>
+          <p class="dress-label">
+            <span data-lang-inline="it">Dress Code Consigliato</span>
+            <span data-lang-inline="pt">Dress Code Sugerido</span>
+            <span data-lang-inline="en">Suggested Dress Code</span>
+          </p>
           <p class="dress-value">
             <span data-lang-inline="it">Formal Attire</span>
             <span data-lang-inline="pt">Passeio Completo</span>
@@ -1986,17 +1995,17 @@ span[data-lang-inline] { display: none; }
   <div class="curitiba-text">
     <div data-lang="it">
       <p class="section-eyebrow">Per chi viene in trasferta</p>
-      <h2 class="section-title">Curitiba e il Brasile</h2>
-      <p class="gifts-intro" style="font-size:0.88rem;margin-bottom:0;margin-top:-16px;">Per chi di voi ci seguirà fino a Curitiba, saremmo lieti di ospitarvi per la notte tra sabato 20 e domenica 21 marzo presso il <a href="https://maps.app.goo.gl/8y3dePRS6DqPmWYz9" target="_blank" rel="noopener" style="color:var(--sage-dark);text-decoration:underline;">Quality Hotel</a>. Per chi di voi desiderasse prolungare la vacanza in Brasile scriveteci e vi daremo tutti i contatti necessari.</p>
+      <h2 class="section-title"><a href="curitiba.html" style="color:inherit;text-decoration:none;">Curitiba e il Brasile</a></h2>
+      <p class="gifts-intro" style="font-size:0.88rem;margin-bottom:0;margin-top:-16px;">Per chi di voi ci seguirà fino a Curitiba, saremmo lieti di ospitarvi per la notte tra sabato 20 e domenica 21 marzo presso il <a href="https://maps.app.goo.gl/8y3dePRS6DqPmWYz9" target="_blank" rel="noopener" style="color:var(--sage-dark);text-decoration:underline;">Quality Hotel</a>. Per chi di voi desiderasse prolungare la vacanza in Brasile: se avete bisogno di consigli, scriveteci e vi daremo tutti i contatti utili.</p>
     </div>
     <div data-lang="pt">
       <p class="section-eyebrow">Para quem vem de fora</p>
-      <h2 class="section-title">Curitiba e o Brasil</h2>
+      <h2 class="section-title"><a href="curitiba.html" style="color:inherit;text-decoration:none;">Curitiba e o Brasil</a></h2>
     </div>
     <div data-lang="en">
       <p class="section-eyebrow">For the travellers</p>
-      <h2 class="section-title">Curitiba and Brazil</h2>
-      <p class="gifts-intro" style="font-size:0.88rem;margin-bottom:0;margin-top:-16px;">For those of you joining us in Curitiba, we would love to have you stay for the night of Saturday 20th to Sunday 21st March at the <a href="https://maps.app.goo.gl/8y3dePRS6DqPmWYz9" target="_blank" rel="noopener" style="color:var(--sage-dark);text-decoration:underline;">Quality Hotel</a>. If you'd like to extend your stay and explore more of Brazil, get in touch and we'll share all the contacts you need.</p>
+      <h2 class="section-title"><a href="curitiba.html" style="color:inherit;text-decoration:none;">Curitiba and Brazil</a></h2>
+      <p class="gifts-intro" style="font-size:0.88rem;margin-bottom:0;margin-top:-16px;">For those of you joining us in Curitiba, we would love to have you stay for the night of Saturday 20th to Sunday 21st March at the <a href="https://maps.app.goo.gl/8y3dePRS6DqPmWYz9" target="_blank" rel="noopener" style="color:var(--sage-dark);text-decoration:underline;">Quality Hotel</a>. If you'd like to extend your stay and explore more of Brazil, get in touch for any suggestions and we'll share all the contacts you need.</p>
     </div>
 
     <div class="curitiba-categories fade-in-stagger">
@@ -2034,9 +2043,9 @@ span[data-lang-inline] { display: none; }
 
   </div>
 
-  <div class="section-photo" data-section-photo="curitiba" style="transform: rotate(-1.5deg) translateY(18px);">
+  <a href="curitiba.html" class="section-photo" data-section-photo="curitiba" style="transform: rotate(-1.5deg) translateY(18px);display:block;">
     <img src="assets/photos/curitiba.jpg" alt="Curitiba">
-  </div>
+  </a>
 
 </div>
 </section>
@@ -2062,7 +2071,7 @@ span[data-lang-inline] { display: none; }
     <div data-lang="en">
       <p class="section-eyebrow">Gift List</p>
       <h2 class="section-title">Gifts</h2>
-      <p class="gifts-intro">Your presence is the greatest gift. For those who'd like to give something, here are a few suggestions!</p>
+      <p class="gifts-intro">Your presence is the greatest gift for us and the only one that truly matters! For those of you that wish to surprise us with a little something, here are a few suggestions.</p>
     </div>
   </div>
 
@@ -2155,9 +2164,9 @@ span[data-lang-inline] { display: none; }
           <span data-lang-inline="en">Italy Account</span>
         </label>
         <p class="iban-value">
-          <span data-lang-inline="it">LU39 8100 SATI 3261 0500</span>
-          <span data-lang-inline="pt">LU39 8100 SATI 3261 0500</span>
-          <span data-lang-inline="en">LU39 8100 SATI 3261 0500</span>
+          <span data-lang-inline="it"><span class="no-detect">LU39 8100 SATI 3261 0500</span></span>
+          <span data-lang-inline="pt"><span class="no-detect">LU39 8100 SATI 3261 0500</span></span>
+          <span data-lang-inline="en"><span class="no-detect">LU39 8100 SATI 3261 0500</span></span>
         </p>
       </div>
       <div class="iban-entry">
@@ -2398,7 +2407,7 @@ span[data-lang-inline] { display: none; }
               <span data-lang-inline="en">Ceremony · March 20, 2027 · 4:00 PM</span>
             </p>
           </div>
-          <a class="travel-card-maps" href="https://maps.google.com/maps?q=R.+Vit%C3%B3rio+Jo%C3%A3o+Brunor+688+Abranches+Curitiba+PR" target="_blank" rel="noopener" onclick="event.stopPropagation()">Maps ↗</a>
+          <a class="travel-card-maps" href="https://maps.app.goo.gl/XZtAGhQ4uXsfyD767" target="_blank" rel="noopener" onclick="event.stopPropagation()">Maps ↗</a>
         </div>
 
         <div class="travel-card cat-venue" data-place="graciosa" tabindex="0" role="button">
@@ -3017,7 +3026,7 @@ function initInlineMaps() {
   osmTiles().addTo(mapPW);
   L.marker([LUBNA.lat, LUBNA.lng], { icon: makeInlineIcon('assets/icon-prewedding.svg', '#4A5740', 40) })
     .addTo(mapPW)
-    .bindPopup('<div class="map-popup"><strong>Lubna</strong><span>Via Vezza d\'Oglio 14, Milano</span><a class="brazil-popup-link" href="https://maps.google.com/maps?q=Via+Vezza+d\'Oglio+14+Milano" target="_blank" rel="noopener">Maps ↗</a></div>')
+    .bindPopup('<div class="map-popup"><strong>Lubna</strong><span>Via Vezza d\'Oglio 14, Milano</span><a class="brazil-popup-link" href="https://maps.app.goo.gl/Y7XguSvjbVjZDW1S7" target="_blank" rel="noopener">Maps ↗</a></div>')
     .openPopup();
 
   // ── Cerimonia map: Sant'Ana + Graciosa ──
@@ -3037,7 +3046,7 @@ function initInlineMaps() {
 
   L.marker([SANTANA.lat, SANTANA.lng], { icon: makeInlineIcon('assets/icon-church.svg', '#4A5740', 40) })
     .addTo(mapCer)
-    .bindPopup(`<div class="map-popup"><strong>Igreja de Sant'Ana</strong><span>${subCer[lang]||subCer.pt}</span><a class="brazil-popup-link" href="https://maps.google.com/maps?q=R.+Vit%C3%B3rio+Jo%C3%A3o+Brunor+688+Abranches+Curitiba+PR" target="_blank" rel="noopener">Maps ↗</a></div>`)
+    .bindPopup(`<div class="map-popup"><strong>Igreja de Sant'Ana</strong><span>${subCer[lang]||subCer.pt}</span><a class="brazil-popup-link" href="https://maps.app.goo.gl/XZtAGhQ4uXsfyD767" target="_blank" rel="noopener">Maps ↗</a></div>`)
     .openPopup();
 
   L.marker([GRACIOSA.lat, GRACIOSA.lng], { icon: makeInlineIcon('assets/icon-club.svg', '#6B7A5E', 36) })
