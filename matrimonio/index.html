@@ -1644,13 +1644,10 @@ footer {
 span[data-lang-inline] { display: none; }
 
 /* IT-only nav link and pre-wedding section */
-.lang-pt .nav-prewedding,
-.lang-en .nav-prewedding { display: none; }
+.lang-pt .nav-prewedding { display: none; }
 
-.lang-pt #prewedding,
-.lang-en #prewedding { display: none; }
-.lang-pt .prewedding-divider,
-.lang-en .prewedding-divider { display: none !important; }
+.lang-pt #prewedding { display: none; }
+.lang-pt .prewedding-divider { display: none !important; }
 
 /* ════════════════════════════════════════════════════
    SCROLL ANIMATIONS — fade-in on scroll
@@ -1816,7 +1813,10 @@ span[data-lang-inline] { display: none; }
      ══════════════════════════════════════════ -->
 <section id="prewedding">
 
-  <p class="section-eyebrow fade-in">In attesa della festa</p>
+  <p class="section-eyebrow fade-in">
+    <span data-lang-inline="it">In attesa della festa</span>
+    <span data-lang-inline="en">Before the wedding</span>
+  </p>
   <h2 class="section-title fade-in">Pre-Wedding</h2>
 
   <div class="section-with-map fade-in">
@@ -1828,14 +1828,20 @@ span[data-lang-inline] { display: none; }
           <div class="timeline-icon">
             <img src="assets/icon-prewedding.svg" alt="Lubna">
           </div>
-          <p class="timeline-label">Party con DJ pre matrimonio</p>
+          <p class="timeline-label">
+            <span data-lang-inline="it">Party con DJ pre matrimonio</span>
+            <span data-lang-inline="en">Pre-wedding DJ party</span>
+          </p>
           <div class="timeline-place-row">
             <p class="timeline-place">Lubna</p>
             <div class="section-inline-photo" data-section-photo="prewedding">
               <img src="assets/photos/prewedding.jpg" alt="Pre-wedding">
             </div>
           </div>
-          <p class="timeline-date">6 febbraio 2027 &nbsp;·&nbsp; ore 20:00</p>
+          <p class="timeline-date">
+            <span data-lang-inline="it">6 febbraio 2027 &nbsp;·&nbsp; ore 20:00</span>
+            <span data-lang-inline="en">February 6, 2027 &nbsp;·&nbsp; 8:00 PM</span>
+          </p>
           <p class="timeline-address">Via Vezza d'Oglio 14, 20139 Milano</p>
           <a class="timeline-maps-link" href="https://maps.google.com/maps?q=Via+Vezza+d'Oglio+14+Milano" target="_blank" rel="noopener">Maps ↗</a>
         </div>
@@ -1844,7 +1850,10 @@ span[data-lang-inline] { display: none; }
       <div class="dress-code-block">
         <img class="dress-icon" src="assets/icon-predress.svg" alt="" aria-hidden="true">
         <div>
-          <p class="dress-label">Dress Code Consigliato</p>
+          <p class="dress-label">
+            <span data-lang-inline="it">Dress Code Consigliato</span>
+            <span data-lang-inline="en">Suggested Dress Code</span>
+          </p>
           <p class="dress-value">Cocktail Attire</p>
         </div>
       </div>
